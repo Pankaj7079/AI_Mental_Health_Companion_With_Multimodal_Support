@@ -1,0 +1,79 @@
+[project]
+name = "ai-mental-health-companion"
+version = "0.1.0"
+description = "An AI system that understands emotional and mental states using facial expressions and text to provide safe, personalized mental health support."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Pankaj Kumar", email = "pankajsingh341035@gmail.com" }
+]
+keywords = [
+    "mental-health",
+    "multimodal-ai",
+    "emotion-recognition",
+    "nlp",
+    "computer-vision",
+    "llm",
+    "ai-safety"
+]
+
+dependencies = [
+    # Core ML & DL
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "numpy",
+    "pandas",
+
+    # Computer Vision
+    "opencv-python",
+    "pillow",
+
+    # NLP & Transformers
+    "transformers>=4.35.0",
+    "datasets",
+    "sentencepiece",
+
+    # Model Utilities
+    "scikit-learn",
+    "tqdm",
+
+    # LLM Integration
+    "google-generativeai",
+
+    # Safety & Backend
+    "fastapi",
+    "uvicorn",
+
+    # Database
+    "sqlalchemy",
+
+    # Emergency Services
+    "twilio",
+
+    # Environment Management
+    "python-dotenv"
+]
+
+[project.optional-dependencies]
+dev = [
+    "black",
+    "flake8",
+    "isort",
+    "jupyter"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.black]
+line-length = 88
+target-version = ["py39"]
+
+[tool.isort]
+profile = "black"
+
+[tool.flake8]
+max-line-length = 88
+exclude = ["__pycache__", ".venv"]

@@ -1,0 +1,34 @@
+# Core dependencies
+numpy
+pandas
+matplotlib
+opencv-python
+tensorflow
+torch
+torchvision
+torchaudio
+
+# Face emotion recognition (FER)
+deepface
+mtcnn
+
+# Sentiment analysis (NLP)
+transformers
+sentencepiece
+scikit-learn
+
+# Flask / Streamlit backend
+streamlit
+
+# Additional utilities
+tqdm
+Pillow
+requests
+regex
+
+# Optional visualization tools
+plotly
+seaborn
+
+# For webcam or real-time video feed (optional)
+imutils
